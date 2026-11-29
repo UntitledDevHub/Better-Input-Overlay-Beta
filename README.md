@@ -1,4 +1,4 @@
-# Better Input Overlay
+# Better Input Overlay BETA
 
 Take your gameplay overlay to the next level! Better Input Overlay gives you more customization, flexibility, and control over how your keyboard and mouse inputs appear in OBS Studio.
 
